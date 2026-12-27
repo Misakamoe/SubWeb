@@ -23,17 +23,6 @@
       "ownerId": null,
       "updatedAt": "2026-12-27T00:00:00Z",
       "issueNumber": null
-    },
-    {
-      "id": "DD2612",
-      "label": "DD2312",
-      "group": "Extra",
-      "sourceType": "inline",
-      "file": "DD2612.ini",
-      "owner": "UU189",
-      "ownerId": 143976969,
-      "updatedAt": "2026-12-27T13:56:07.107Z",
-      "issueNumber": 1
     }
   ]
 }
