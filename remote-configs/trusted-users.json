@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "description": "允许通过 Issue 自动提交/更新远程配置的受信任 GitHub 账号列表（仓库所有者默认拥有权限）。每项可写用户名字符串（如 \"alice\"）或对象 {\"login\": \"alice\", \"id\": 123456}。",
+  "users": [
+    {
+      "login": "Misakamoe",
+      "id": 104571689
+    }
+  ]
+}

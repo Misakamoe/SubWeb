@@ -1,0 +1,37 @@
+[
+  {
+    "label": "Universal",
+    "options": [
+      {
+        "label": "BASIC",
+        "value": "https://gist.githubusercontent.com/Misakamoe/f9eb77a91fd1a582cedf13e362123cf6/raw/Basic.ini"
+      }
+    ]
+  },
+  {
+    "label": "Customized",
+    "options": [
+      {
+        "label": "Misaka",
+        "value": "https://gist.githubusercontent.com/Misakamoe/f9eb77a91fd1a582cedf13e362123cf6/raw/Custom.ini"
+      },
+      {
+        "label": "YX-ADFull",
+        "value": "https://raw.githubusercontent.com/Yixie2020/clashrule/master/YX-ADFull.ini"
+      }
+    ]
+  },
+  {
+    "label": "Extra",
+    "options": [
+      {
+        "label": "ADLite",
+        "value": "https://gist.githubusercontent.com/Misakamoe/f9eb77a91fd1a582cedf13e362123cf6/raw/ADLite.ini"
+      },
+      {
+        "label": "YX-ADLite",
+        "value": "https://raw.githubusercontent.com/Yixie2020/clashrule/master/YX-ADLite.ini"
+      }
+    ]
+  }
+]

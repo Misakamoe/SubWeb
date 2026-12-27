@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "rawBaseUrl": "https://raw.githubusercontent.com/Misakamoe/SubWeb/master/remote-configs/files/",
+  "items": [
+    {
+      "id": "DYNSS",
+      "label": "YND",
+      "group": "Customized",
+      "sourceType": "inline",
+      "file": "DYNSS.ini",
+      "owner": null,
+      "ownerId": null,
+      "updatedAt": "2026-12-27T00:00:00Z",
+      "issueNumber": null
+    },
+    {
+      "id": "DGJ",
+      "label": "DDJ",
+      "group": "Extra",
+      "sourceType": "inline",
+      "file": "DGJ.ini",
+      "owner": null,
+      "ownerId": null,
+      "updatedAt": "2026-12-27T00:00:00Z",
+      "issueNumber": null
+    }
+  ]
+}

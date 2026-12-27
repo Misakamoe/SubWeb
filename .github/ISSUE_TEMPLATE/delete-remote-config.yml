@@ -1,0 +1,26 @@
+name: 删除配置
+description: 删除你自己之前提交过的远程配置
+title: "[Delete Config] "
+labels: ["remote-config-delete"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        填写你要删除的「配置编号」即可，仅配置原作者本人或仓库管理员可删除，不能删除他人配置或内置预设。
+
+  - type: input
+    id: config_id
+    attributes:
+      label: 配置编号
+      description: 你之前提交配置时填写的配置编号（例如 alice）
+      placeholder: alice
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认操作
+      options:
+        - label: 确认删除这份配置（删除后网页下拉框将移除该选项）
+          required: true
